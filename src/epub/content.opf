@@ -78,8 +78,8 @@
 		<link href="https://en.wikipedia.org/wiki/N._C._Wyeth" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79054878.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Papeters</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Papeters</meta>
+		<dc:contributor id="transcriber-1">Patricia Peters</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Peters, Patricia</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Mary Meehan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Meehan, Mary</meta>
